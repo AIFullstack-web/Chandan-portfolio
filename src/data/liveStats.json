@@ -1,0 +1,202 @@
+{
+  "lastSynced": "2026-12-30T17:44:02.692Z",
+  "syncSource": "Manual sync",
+  "github": {
+    "handle": "ChandanLabs",
+    "profileUrl": "https://github.com/ChandanLabs",
+    "publicRepos": 48,
+    "followers": 69,
+    "stars": 13,
+    "commitsLast30Days": 47,
+    "pullRequestsLast30Days": 9,
+    "recentActivity": [
+      {
+        "kind": "Pull request",
+        "title": "merged pull request #1",
+        "repo": "sentinelai-security-platform",
+        "date": "2026-12-30T17:19:08Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/pull/1",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "opened pull request #1",
+        "repo": "sentinelai-security-platform",
+        "date": "2026-12-30T16:49:24Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/pull/1",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "veeva-practice-test-projects",
+        "date": "2026-12-29T17:20:18Z",
+        "url": "https://github.com/ChandanLabs/veeva-practice-test-projects/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "veeva-practice-test-projects",
+        "date": "2026-12-29T17:12:06Z",
+        "url": "https://github.com/ChandanLabs/veeva-practice-test-projects/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "veeva-practice-test-projects",
+        "date": "2026-12-29T17:00:38Z",
+        "url": "https://github.com/ChandanLabs/veeva-practice-test-projects/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Pull request",
+        "title": "merged pull request #12",
+        "repo": "veeva-practice-test-projects",
+        "date": "2026-12-29T17:20:17Z",
+        "url": "https://github.com/ChandanLabs/veeva-practice-test-projects/pull/12",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "opened pull request #12",
+        "repo": "veeva-practice-test-projects",
+        "date": "2026-12-29T17:20:04Z",
+        "url": "https://github.com/ChandanLabs/veeva-practice-test-projects/pull/12",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "Veeva_System_Training",
+        "date": "2026-12-28T15:23:34Z",
+        "url": "https://github.com/ChandanLabs/Veeva_System_Training/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "submitready-aws",
+        "date": "2026-12-27T11:01:17Z",
+        "url": "https://github.com/ChandanLabs/submitready-aws/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "submitready-aws",
+        "date": "2026-12-27T10:47:38Z",
+        "url": "https://github.com/ChandanLabs/submitready-aws/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "submitready-aws",
+        "date": "2026-12-27T10:47:36Z",
+        "url": "https://github.com/ChandanLabs/submitready-aws/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "submitready-aws",
+        "date": "2026-12-27T08:32:31Z",
+        "url": "https://github.com/ChandanLabs/submitready-aws/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      }
+    ],
+    "topRepos": [
+      {
+        "name": "OmniSync",
+        "stars": 2,
+        "url": "https://github.com/ChandanLabs/OmniSync",
+        "description": " OmniSync CP Architect  > Platform-agnostic competitive programming synchronization engine and analytics dashboard."
+      },
+      {
+        "name": "sentinelai-security-platform",
+        "stars": 1,
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform",
+        "description": "AI-powered intelligent security monitoring and anomaly detection platform for real-time event analysis, risk scoring, alerts, and incident investigation."
+      },
+      {
+        "name": "Veeva_System_Training",
+        "stars": 1,
+        "url": "https://github.com/ChandanLabs/Veeva_System_Training",
+        "description": "Hands-on practice in Java automation engineering, covering Core Java, Selenium, TestNG, Maven, REST Assured, Playwright, Cucumber, Jenkins, SQL, Linux, AWS, and AI-assisted testing."
+      },
+      {
+        "name": "Chandanportfolio",
+        "stars": 1,
+        "url": "https://github.com/ChandanLabs/Chandanportfolio",
+        "description": ""
+      },
+      {
+        "name": "Building-AI-agents",
+        "stars": 1,
+        "url": "https://github.com/ChandanLabs/Building-AI-agents",
+        "description": "A hands-on AI Agent Engineering Lab building intelligent systems from LLM fundamentals to tool use, memory, RAG, planning, multi-agent orchestration, evaluation, safety, and production-ready workflows."
+      }
+    ],
+    "updatedRepos": [
+      {
+        "name": "submitready-aws",
+        "stars": 0,
+        "url": "https://github.com/ChandanLabs/submitready-aws",
+        "description": "AWS-powered pre-submission quality gate that detects missing, inconsistent, and invalid application documents before submission.",
+        "pushedAt": "2026-12-30T17:26:49Z"
+      },
+      {
+        "name": "sentinelai-security-platform",
+        "stars": 1,
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform",
+        "description": "AI-powered intelligent security monitoring and anomaly detection platform for real-time event analysis, risk scoring, alerts, and incident investigation.",
+        "pushedAt": "2026-12-30T17:19:08Z"
+      },
+      {
+        "name": "ChandanLabs",
+        "stars": 0,
+        "url": "https://github.com/ChandanLabs/ChandanLabs",
+        "description": "",
+        "pushedAt": "2026-12-30T06:33:08Z"
+      },
+      {
+        "name": "veeva-practice-test-projects",
+        "stars": 0,
+        "url": "https://github.com/ChandanLabs/veeva-practice-test-projects",
+        "description": "Multi-module Java Test Automation Framework (Selenium 4, TestNG, Maven, Page Object Model & REST API) built to industry SDET standards.",
+        "pushedAt": "2026-12-29T17:20:17Z"
+      },
+      {
+        "name": "Veeva_System_Training",
+        "stars": 1,
+        "url": "https://github.com/ChandanLabs/Veeva_System_Training",
+        "description": "Hands-on practice in Java automation engineering, covering Core Java, Selenium, TestNG, Maven, REST Assured, Playwright, Cucumber, Jenkins, SQL, Linux, AWS, and AI-assisted testing.",
+        "pushedAt": "2026-12-28T15:23:33Z"
+      }
+    ]
+  },
+  "leetcode": {
+    "handle": "ChandanDebugs",
+    "profileUrl": "https://leetcode.com/u/ChandanDebugs/",
+    "totalSolved": 151,
+    "easy": 95,
+    "medium": 52,
+    "hard": 4,
+    "ranking": 1210647,
+    "streak": 12
+  }
+}
