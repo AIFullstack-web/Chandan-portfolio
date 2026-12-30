@@ -3,11 +3,8 @@ name: Deploy portfolio to GitHub Pages
 on:
   push:
     branches: [main]
-  workflow_run:
-    workflows: ["Sync live stats"]
-    types: [completed]
-    branches: [main]
   workflow_dispatch:
+  workflow_call:
 
 permissions:
   contents: read
@@ -20,7 +17,6 @@ concurrency:
 
 jobs:
   build:
-    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     environment:
       name: github-pages
@@ -29,7 +25,7 @@ jobs:
       - name: Check out site source
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event_name == 'workflow_run' && 'main' || github.ref }}
+          ref: main
 
       - name: Configure Pages
         uses: actions/configure-pages@v5

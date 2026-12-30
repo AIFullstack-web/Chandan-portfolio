@@ -52,6 +52,7 @@ function TrackApp({ track, theme, onThemeChange }: { track: TrackId; theme: Retu
           <Route path="projects" element={<DetailViews track={track} section="projects" />} />
           <Route path="skills" element={<DetailViews track={track} section="skills" />} />
           <Route path="experience" element={<DetailViews track={track} section="experience" />} />
+          <Route path="certifications" element={<DetailViews track={track} section="certifications" />} />
           <Route path="contact" element={<DetailViews track={track} section="contact" />} />
           <Route path="*" element={<Navigate to={`/${track}`} replace />} />
         </Routes>

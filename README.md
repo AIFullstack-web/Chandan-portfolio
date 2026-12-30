@@ -6,8 +6,8 @@ A dual-track engineering portfolio built with React, Vite, TypeScript, and Frame
 
 1. Use this repository as `Chandan-portfolio` (or update `deploymentRepoName` in `src/data/profileData.ts`). Vite uses `base: "./"` and React Router uses `HashRouter`, so project pages and nested views work on GitHub Pages without server rewrites.
 2. In **Settings → Pages**, choose **GitHub Actions** as the build and deployment source. In **Settings → Actions → General**, allow the workflow to write repository contents so the scheduled stats job can update its JSON snapshot.
-3. Push the app to `main`. The `Deploy portfolio to GitHub Pages` workflow type-checks, builds `dist/`, and deploys it with the official Pages actions. The workflow also deploys after a successful live-stats sync.
-4. Use **Actions → Sync live stats → Run workflow** to seed or refresh public GitHub and LeetCode statistics. The same workflow runs daily at midnight UTC. LinkedIn does not provide an accessible public posts API, so add verified public highlights manually as described below.
+3. Push the app to `main`. The `Deploy portfolio to GitHub Pages` workflow type-checks, builds `dist/`, and deploys it with the official Pages actions. The stats workflow also calls this deployment only after a changed snapshot is committed.
+4. Use **Actions → Sync live stats → Run workflow** to seed or refresh public GitHub and LeetCode statistics. The same workflow polls hourly at 17 minutes past the hour (UTC), and deploys the refreshed portfolio only when the snapshot changes. Scheduled runs can be delayed by GitHub Actions queueing, so updates are near-hourly rather than instantaneous. LinkedIn does not provide an accessible public posts API, so add verified public highlights manually as described below.
 
 ## Local development
 
@@ -16,7 +16,7 @@ npm ci
 npm run dev
 ```
 
-Run the production type-check and build with `npm run build`, then preview the generated site using `npm run preview`.
+Run the stats-sync tests with `npm run test:stats`. Run the production type-check and build with `npm run build`, then preview the generated site using `npm run preview`.
 
 ## Profile details to personalize
 

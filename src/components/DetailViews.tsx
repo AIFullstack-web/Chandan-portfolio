@@ -3,7 +3,7 @@ import { profileData, type TrackId } from "../data/profileData";
 
 interface DetailViewsProps {
   track: TrackId;
-  section: "projects" | "skills" | "experience" | "contact";
+  section: "projects" | "skills" | "experience" | "certifications" | "contact";
 }
 
 export function DetailViews({ track, section }: DetailViewsProps) {
@@ -63,37 +63,64 @@ export function DetailViews({ track, section }: DetailViewsProps) {
     return (
       <div className="detail-page">
         <div className="detail-heading">
-          <span className="eyebrow">FOUNDATIONS & CREDIBLE SIGNALS</span>
-          <h1>Learning through<br /><span>building.</span></h1>
-          <p>Academic foundations, certification, and project work—clearly distinguished from employment history.</p>
+          <span className="eyebrow">EXPERIENCE & EDUCATION</span>
+          <h1>Work built<br /><span>through practice.</span></h1>
+          <p>Hands-on internships, QA automation training, and academic background.</p>
         </div>
         <div className="experience-list">
-          <article className="experience-item">
+          {profileData.experience.map((item) => {
+            const Icon = item.kind === "training" ? BookOpen : BriefcaseBusiness;
+            return (
+              <article className="experience-item" key={item.organization}>
+                <span className="experience-icon"><Icon size={19} /></span>
+                <div>
+                  <span className="eyebrow">{item.period}</span>
+                  <h2>{item.role}</h2>
+                  <p className="experience-organization">{item.organization}</p>
+                  <ul className="experience-bullets">{item.highlights.map((highlight) => <li key={highlight}>{highlight}</li>)}</ul>
+                  <div className="tag-list">{item.skills.map((skill) => <span key={skill}>{skill}</span>)}</div>
+                </div>
+              </article>
+            );
+          })}
+          <article className="experience-item education-item">
             <span className="experience-icon"><GraduationCap size={19} /></span>
-            <div><span className="eyebrow">EDUCATION · {profileData.education.graduation}</span><h2>{profileData.education.degree}</h2>
+            <div>
+              <span className="eyebrow">EDUCATION · {profileData.education.period}</span>
+              <h2>{profileData.education.degree}</h2>
               <p>{profileData.education.institution} · {profileData.education.location}</p>
               <span className="experience-proof">CGPA <b>{profileData.education.cgpa}</b></span>
             </div>
           </article>
-          <article className="experience-item">
-            <span className="experience-icon"><Award size={19} /></span>
-            <div><span className="eyebrow">CERTIFICATION · {profileData.certification.earned.toUpperCase()}</span><h2>{profileData.certification.name}</h2>
-              <p>Oracle Cloud Infrastructure · AI Foundations</p>
-            </div>
-          </article>
-          <article className="experience-item">
-            <span className="experience-icon"><BookOpen size={19} /></span>
-            <div><span className="eyebrow">ACADEMIC MINORS</span><h2>{profileData.minors.join(" & ")}</h2>
-              <p>Applied across AI-native software engineering and quality automation project work.</p>
-            </div>
-          </article>
-          <article className="experience-item">
-            <span className="experience-icon"><BriefcaseBusiness size={19} /></span>
-            <div><span className="eyebrow">PROJECT EXPERIENCE</span><h2>Independent and collaborative engineering</h2>
-              <p>Architecture, implementation, verification, and iteration are demonstrated through the linked projects. No unverified employer or job title is presented.</p>
-            </div>
-          </article>
         </div>
+      </div>
+    );
+  }
+
+  if (section === "certifications") {
+    return (
+      <div className="detail-page">
+        <div className="detail-heading">
+          <span className="eyebrow">PROFESSIONAL CERTIFICATIONS & TRAINING</span>
+          <h1>Credentials<br /><span>earned.</span></h1>
+          <p>Certifications, course results, and training from their listed issuers.</p>
+        </div>
+        <section className="certification-grid" aria-label="Certifications">
+          {profileData.certifications.map((certification) => (
+            <article className="certification-card" key={certification.name}>
+              <span className="detail-icon"><Award size={18} /></span>
+              <span className="eyebrow">
+                {certification.type ? certification.type.toUpperCase() : "CERTIFICATION"}
+                {certification.earned ? ` · ${certification.earned.toUpperCase()}` : ""}
+              </span>
+              <h2>{certification.name}</h2>
+              <div className="certification-meta">
+                <p>{certification.issuer}</p>
+                {certification.status && <span className="credential-status">{certification.status}</span>}
+              </div>
+            </article>
+          ))}
+        </section>
       </div>
     );
   }
