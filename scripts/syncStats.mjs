@@ -63,10 +63,12 @@ async function syncGitHub(cached) {
     ]);
 
     let events = [];
+    let eventsAvailable = false;
     try {
       events = await fetchJson("https://api.github.com/users/ChandanLabs/events/public?per_page=100", {
         headers: githubHeaders,
       });
+      eventsAvailable = true;
     } catch (error) {
       console.warn(`GitHub public events unavailable; keeping recent activity cache: ${error.message}`);
     }
@@ -115,10 +117,14 @@ async function syncGitHub(cached) {
       publicRepos: user.public_repos,
       followers: user.followers,
       stars: repos.reduce((total, repo) => total + (repo.stargazers_count || 0), 0),
-      commitsLast30Days: recentEvents.reduce((total, event) =>
-        total + (event.type === "PushEvent" ? Math.max(1, event.payload?.commits?.length || 1) : 0), 0),
-      pullRequestsLast30Days: recentEvents.filter((event) => event.type === "PullRequestEvent").length,
-      recentActivity: recentActivity.length ? recentActivity : cached.github.recentActivity || [],
+      commitsLast30Days: eventsAvailable
+        ? recentEvents.reduce((total, event) =>
+          total + (event.type === "PushEvent" ? Math.max(1, event.payload?.commits?.length || 1) : 0), 0)
+        : cached.github.commitsLast30Days ?? null,
+      pullRequestsLast30Days: eventsAvailable
+        ? recentEvents.filter((event) => event.type === "PullRequestEvent").length
+        : cached.github.pullRequestsLast30Days ?? null,
+      recentActivity: eventsAvailable ? recentActivity : cached.github.recentActivity || [],
       topRepos: [...repos]
         .sort((a, b) => (b.stargazers_count || 0) - (a.stargazers_count || 0))
         .slice(0, 5)

@@ -74,7 +74,7 @@ export function WorkflowFeed({ track }: { track: TrackId }) {
           <span className="eyebrow">ENGINEERING SIGNAL · LIVE PIPELINE</span>
           <h2 id="feed-title">Work leaves a trail.</h2>
         </div>
-        <span className="sync-badge"><span className="sync-dot" /> Last synced: {synchedDate} via {stats.syncSource}</span>
+        <span className="sync-badge"><span className="sync-dot" /> Snapshot updated: {synchedDate} via {stats.syncSource}</span>
       </div>
 
       <div className="signal-grid">
@@ -91,7 +91,7 @@ export function WorkflowFeed({ track }: { track: TrackId }) {
           </div>
           {stats.github.commitsLast30Days != null && (
             <div className="activity-counts">
-              <span><GitBranch size={13} /> {stats.github.commitsLast30Days} recent pushes</span>
+              <span><GitBranch size={13} /> {stats.github.commitsLast30Days} commits / 30d</span>
               <span>{stats.github.pullRequestsLast30Days ?? 0} PR events</span>
             </div>
           )}

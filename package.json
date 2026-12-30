@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "test:stats": "node --test scripts/syncStats.test.mjs"
   },
   "dependencies": {
     "framer-motion": "^12.23.26",

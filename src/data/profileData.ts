@@ -43,7 +43,7 @@ export const profileData = {
     linkedinHandle: "LinkedIn profile",
     deploymentRepoName: "Chandan-portfolio",
     email: "chandan.kumar.sah.teli2005@gmail.com",
-    avatarUrl: `${import.meta.env.BASE_URL}assets/chandan-avatar.png`,
+    avatarUrl: `${import.meta.env.BASE_URL}assets/chandan-avatar.jpg`,
     resumeUrl: `${import.meta.env.BASE_URL}ChandanKumarSahTeli_Resume.pdf`,
   },
   tracks: {

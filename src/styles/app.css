@@ -156,8 +156,8 @@
 .section-heading h2 { margin: 9px 0 0; font-size: clamp(1.65rem, 3vw, 2.35rem); letter-spacing: -.06em; }
 .sync-badge { display: inline-flex; align-items: center; gap: 8px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 7px; color: var(--muted); font: .55rem var(--mono); }
 .sync-dot { width: 6px; height: 6px; background: var(--track-accent); box-shadow: none; }
-.signal-grid { display: grid; grid-template-columns: 1.25fr 1fr 1fr; gap: 13px; }
-.signal-card { min-width: 0; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
+.signal-grid { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); align-items: stretch; gap: 13px; }
+.signal-card { display: flex; min-width: 0; flex-direction: column; padding: 17px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); }
 .signal-card-heading { display: flex; align-items: center; gap: 10px; }
 .signal-icon { display: grid; width: 35px; height: 35px; flex: 0 0 auto; place-items: center; border: 1px solid var(--line); border-radius: 10px; color: var(--text); background: var(--surface-raised); }
 .leetcode-icon { color: #ffb44f; }.linkedin-icon { color: #77b8ff; }
@@ -172,16 +172,16 @@
 .activity-row:not(:last-child) .timeline-node::after { position: absolute; top: 7px; left: 2px; width: 1px; height: 33px; background: var(--line); content: ""; }
 .activity-copy { display: grid; gap: 3px; min-width: 0; }.activity-copy b { overflow: hidden; color: var(--text); font-size: .61rem; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }.activity-copy small { color: var(--muted); font: .52rem var(--mono); }.activity-row time { color: var(--subtle); font: .5rem var(--mono); }
 .feed-empty { margin: 13px 0; color: var(--muted); font-size: .66rem; line-height: 1.6; }
-.repo-ribbon { display: grid; gap: 8px; margin-top: 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+.repo-ribbon { display: grid; gap: 8px; margin-top: 8px; padding-top: 12px; border-top: 1px solid var(--line); }.github-signal .repo-ribbon:last-child { margin-top: auto; }
 .micro-label { color: var(--subtle); font-size: .5rem; }.repo-ribbon a { display: flex; justify-content: space-between; gap: 8px; color: var(--text); text-decoration: none; font-size: .6rem; }.repo-ribbon a span { color: var(--muted); font: .53rem var(--mono); }
 .leetcode-total { display: flex; align-items: baseline; gap: 8px; margin: 21px 0 14px; }.leetcode-total b { font: 500 2.15rem var(--mono); letter-spacing: -.08em; }.leetcode-total span { color: var(--muted); font-size: .61rem; }
 .difficulty-bars { display: grid; gap: 10px; }.difficulty-row { display: grid; grid-template-columns: 47px minmax(25px,1fr) 80px; align-items: center; gap: 8px; color: var(--muted); font-size: .56rem; }.difficulty-row > div { height: 5px; overflow: hidden; border-radius: 9px; background: var(--surface-raised); }.difficulty-row i { display: block; height: 100%; border-radius: inherit; background: #7fcb6b; }.difficulty-row.medium i { background: #efbd59; }.difficulty-row.hard i { background: #ef7979; }.difficulty-row b { color: var(--text); font: .54rem var(--mono); text-align: right; }
 .leetcode-meta { display: flex; gap: 24px; margin-top: 17px; padding-top: 13px; border-top: 1px solid var(--line); }.leetcode-meta span { display: grid; gap: 3px; }.leetcode-meta b { font: .72rem var(--mono); }.leetcode-meta small { color: var(--subtle); font-size: .54rem; }
-.signal-text-link { display: inline-flex; align-items: center; gap: 5px; margin-top: 15px; color: var(--track-accent); text-decoration: none; font-size: .6rem; }
+.signal-text-link { display: inline-flex; align-items: center; gap: 5px; margin-top: auto; padding-top: 15px; color: var(--track-accent); text-decoration: none; font-size: .6rem; }
 .linkedin-empty { margin-top: 21px; padding: 13px; border: 1px dashed var(--line); border-radius: 8px; }.linkedin-empty p { margin: 8px 0 0; color: var(--muted); font-size: .62rem; line-height: 1.6; }.linkedin-empty code { color: var(--track-accent); font-family: var(--mono); font-size: .57rem; }
 .linkedin-empty a { display: inline-flex; align-items: center; gap: 5px; margin-top: 10px; color: var(--track-accent); text-decoration: none; font-size: .59rem; }
 .linkedin-highlight { display: grid; gap: 7px; margin-top: 17px; padding: 12px; border: 1px solid var(--line); border-radius: 8px; text-decoration: none; }.linkedin-highlight small { color: var(--track-accent); font: .5rem var(--mono); letter-spacing: .06em; }.linkedin-highlight b { font-size: .72rem; }.linkedin-highlight > span { color: var(--muted); font-size: .61rem; line-height: 1.55; }
-.track-signal { display: flex; align-items: center; gap: 6px; margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: .57rem; }.track-signal-dot { width: 7px; height: 7px; border-radius: 50%; }.track-signal-dot.violet { background: var(--violet); }.track-signal-dot.lime { background: var(--accent); }.track-signal b { color: var(--text); }.track-signal small { margin-left: auto; color: var(--subtle); font: .5rem var(--mono); }
+.track-signal { display: flex; align-items: center; gap: 6px; margin-top: auto; padding-top: 12px; border-top: 1px solid var(--line); color: var(--muted); font-size: .57rem; }.track-signal-dot { width: 7px; height: 7px; border-radius: 50%; }.track-signal-dot.violet { background: var(--violet); }.track-signal-dot.lime { background: var(--accent); }.track-signal b { color: var(--text); }.track-signal small { margin-left: auto; color: var(--subtle); font: .5rem var(--mono); }
 .home-footer, .detail-footer { display: flex; justify-content: space-between; gap: 12px; margin-top: 65px; padding-top: 13px; border-top: 1px solid var(--line); color: var(--subtle); font: .52rem var(--mono); letter-spacing: .08em; }
 
 .detail-page { padding: clamp(55px, 8vh, 92px) 0 45px; }
