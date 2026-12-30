@@ -1,15 +1,114 @@
 {
-  "lastSynced": "2026-12-30T17:44:02.692Z",
-  "syncSource": "Manual sync",
+  "lastSynced": "2026-12-30T23:45:30.648Z",
+  "syncSource": "GitHub Actions",
   "github": {
     "handle": "ChandanLabs",
     "profileUrl": "https://github.com/ChandanLabs",
     "publicRepos": 48,
     "followers": 69,
     "stars": 13,
-    "commitsLast30Days": 47,
-    "pullRequestsLast30Days": 9,
+    "commitsLast30Days": 46,
+    "pullRequestsLast30Days": 18,
     "recentActivity": [
+      {
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "sentinelai-security-platform",
+        "date": "2026-12-30T17:15:32Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "sentinelai-security-platform",
+        "date": "2026-12-30T16:51:20Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Pull request",
+        "title": "merged pull request #3",
+        "repo": "sentinelai-security-platform",
+        "date": "2026-12-30T18:49:28Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/pull/3",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "opened pull request #3",
+        "repo": "sentinelai-security-platform",
+        "date": "2026-12-30T18:45:06Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/pull/3",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "merged pull request #2",
+        "repo": "submitready-aws",
+        "date": "2026-12-30T18:44:53Z",
+        "url": "https://github.com/ChandanLabs/submitready-aws/pull/2",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "opened pull request #2",
+        "repo": "submitready-aws",
+        "date": "2026-12-30T18:44:35Z",
+        "url": "https://github.com/ChandanLabs/submitready-aws/pull/2",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "merged pull request #1",
+        "repo": "submitready-aws",
+        "date": "2026-12-30T18:43:54Z",
+        "url": "https://github.com/ChandanLabs/submitready-aws/pull/1",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "opened pull request #1",
+        "repo": "submitready-aws",
+        "date": "2026-12-30T18:43:43Z",
+        "url": "https://github.com/ChandanLabs/submitready-aws/pull/1",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "merged pull request #3",
+        "repo": "Chandan-portfolio",
+        "date": "2026-12-30T18:15:42Z",
+        "url": "https://github.com/AIFullstack-web/Chandan-portfolio/pull/3",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "opened pull request #3",
+        "repo": "Chandan-portfolio",
+        "date": "2026-12-30T18:01:14Z",
+        "url": "https://github.com/AIFullstack-web/Chandan-portfolio/pull/3",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "merged pull request #2",
+        "repo": "Chandan-portfolio",
+        "date": "2026-12-30T17:57:40Z",
+        "url": "https://github.com/AIFullstack-web/Chandan-portfolio/pull/2",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
       {
         "kind": "Pull request",
         "title": "merged pull request #1",
@@ -18,105 +117,6 @@
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform/pull/1",
         "commitCount": 0,
         "pullRequestCount": 1
-      },
-      {
-        "kind": "Pull request",
-        "title": "opened pull request #1",
-        "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T16:49:24Z",
-        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/pull/1",
-        "commitCount": 0,
-        "pullRequestCount": 1
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "veeva-practice-test-projects",
-        "date": "2026-12-29T17:20:18Z",
-        "url": "https://github.com/ChandanLabs/veeva-practice-test-projects/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "veeva-practice-test-projects",
-        "date": "2026-12-29T17:12:06Z",
-        "url": "https://github.com/ChandanLabs/veeva-practice-test-projects/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "veeva-practice-test-projects",
-        "date": "2026-12-29T17:00:38Z",
-        "url": "https://github.com/ChandanLabs/veeva-practice-test-projects/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Pull request",
-        "title": "merged pull request #12",
-        "repo": "veeva-practice-test-projects",
-        "date": "2026-12-29T17:20:17Z",
-        "url": "https://github.com/ChandanLabs/veeva-practice-test-projects/pull/12",
-        "commitCount": 0,
-        "pullRequestCount": 1
-      },
-      {
-        "kind": "Pull request",
-        "title": "opened pull request #12",
-        "repo": "veeva-practice-test-projects",
-        "date": "2026-12-29T17:20:04Z",
-        "url": "https://github.com/ChandanLabs/veeva-practice-test-projects/pull/12",
-        "commitCount": 0,
-        "pullRequestCount": 1
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "Veeva_System_Training",
-        "date": "2026-12-28T15:23:34Z",
-        "url": "https://github.com/ChandanLabs/Veeva_System_Training/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "submitready-aws",
-        "date": "2026-12-27T11:01:17Z",
-        "url": "https://github.com/ChandanLabs/submitready-aws/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "submitready-aws",
-        "date": "2026-12-27T10:47:38Z",
-        "url": "https://github.com/ChandanLabs/submitready-aws/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "submitready-aws",
-        "date": "2026-12-27T10:47:36Z",
-        "url": "https://github.com/ChandanLabs/submitready-aws/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "submitready-aws",
-        "date": "2026-12-27T08:32:31Z",
-        "url": "https://github.com/ChandanLabs/submitready-aws/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
       }
     ],
     "topRepos": [
@@ -153,39 +153,39 @@
     ],
     "updatedRepos": [
       {
-        "name": "submitready-aws",
+        "name": "ChandanLabs",
         "stars": 0,
-        "url": "https://github.com/ChandanLabs/submitready-aws",
-        "description": "AWS-powered pre-submission quality gate that detects missing, inconsistent, and invalid application documents before submission.",
-        "pushedAt": "2026-12-30T17:26:49Z"
+        "url": "https://github.com/ChandanLabs/ChandanLabs",
+        "description": "",
+        "pushedAt": "2026-12-30T19:34:46Z"
       },
       {
         "name": "sentinelai-security-platform",
         "stars": 1,
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform",
         "description": "AI-powered intelligent security monitoring and anomaly detection platform for real-time event analysis, risk scoring, alerts, and incident investigation.",
-        "pushedAt": "2026-12-30T17:19:08Z"
+        "pushedAt": "2026-12-30T18:49:27Z"
       },
       {
-        "name": "ChandanLabs",
+        "name": "submitready-aws",
         "stars": 0,
-        "url": "https://github.com/ChandanLabs/ChandanLabs",
-        "description": "",
-        "pushedAt": "2026-12-30T06:33:08Z"
+        "url": "https://github.com/ChandanLabs/submitready-aws",
+        "description": "AWS-powered pre-submission quality gate that detects missing, inconsistent, and invalid application documents before submission.",
+        "pushedAt": "2026-12-30T18:44:52Z"
       },
       {
         "name": "veeva-practice-test-projects",
         "stars": 0,
         "url": "https://github.com/ChandanLabs/veeva-practice-test-projects",
         "description": "Multi-module Java Test Automation Framework (Selenium 4, TestNG, Maven, Page Object Model & REST API) built to industry SDET standards.",
-        "pushedAt": "2026-12-29T17:20:17Z"
+        "pushedAt": "2026-12-30T18:20:31Z"
       },
       {
-        "name": "Veeva_System_Training",
-        "stars": 1,
-        "url": "https://github.com/ChandanLabs/Veeva_System_Training",
-        "description": "Hands-on practice in Java automation engineering, covering Core Java, Selenium, TestNG, Maven, REST Assured, Playwright, Cucumber, Jenkins, SQL, Linux, AWS, and AI-assisted testing.",
-        "pushedAt": "2026-12-28T15:23:33Z"
+        "name": "Chandan-portfolio",
+        "stars": 0,
+        "url": "https://github.com/ChandanLabs/Chandan-portfolio",
+        "description": "💻 \"Hi, I’m Chandan — a passionate Computer Science student and aspiring AI & Full Stack Developer. I love turning ideas into real-world applications, from Netflix and Spotify clones to my own portfolio site. Currently sharpening my skills in web development, AI, and DSA with Java — always eager to learn, build, and innovate!",
+        "pushedAt": "2026-12-30T18:11:57Z"
       }
     ]
   },
