@@ -101,17 +101,23 @@ export function DetailViews({ track, section }: DetailViewsProps) {
     return (
       <div className="detail-page">
         <div className="detail-heading">
-          <span className="eyebrow">CERTIFICATIONS · VERIFIED CREDENTIALS</span>
+          <span className="eyebrow">PROFESSIONAL CERTIFICATIONS & TRAINING</span>
           <h1>Credentials<br /><span>earned.</span></h1>
-          <p>Professional certification and its issuing organization.</p>
+          <p>Certifications, course results, and training from their listed issuers.</p>
         </div>
         <section className="certification-grid" aria-label="Certifications">
           {profileData.certifications.map((certification) => (
             <article className="certification-card" key={certification.name}>
               <span className="detail-icon"><Award size={18} /></span>
-              <span className="eyebrow">CERTIFICATION · {certification.earned.toUpperCase()}</span>
+              <span className="eyebrow">
+                {certification.type ? certification.type.toUpperCase() : "CERTIFICATION"}
+                {certification.earned ? ` · ${certification.earned.toUpperCase()}` : ""}
+              </span>
               <h2>{certification.name}</h2>
-              <p>{certification.issuer}</p>
+              <div className="certification-meta">
+                <p>{certification.issuer}</p>
+                {certification.status && <span className="credential-status">{certification.status}</span>}
+              </div>
             </article>
           ))}
         </section>

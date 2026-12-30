@@ -70,9 +70,39 @@ export const profileData = {
   ],
   certifications: [
     {
+      name: "AWS Academy Cloud Foundations",
+      issuer: "AWS Academy",
+      type: "Certification",
+      status: "Certified",
+      earned: null,
+    },
+    {
       name: "Oracle Cloud Infrastructure AI Foundations Associate",
       issuer: "Oracle",
+      type: "Certification",
+      status: "Certified",
       earned: "October 2026",
+    },
+    {
+      name: "Oracle Java Foundations",
+      issuer: "Oracle",
+      type: "Certification",
+      status: "Certified",
+      earned: null,
+    },
+    {
+      name: "Data Structures & Algorithms using Java",
+      issuer: "Infosys Springboard",
+      type: "Certification",
+      status: "Elite (68%)",
+      earned: null,
+    },
+    {
+      name: "Data Science for Engineers",
+      issuer: "NPTEL / IIT Madras",
+      status: null,
+      type: "Course",
+      earned: null,
     },
   ],
   links: {
