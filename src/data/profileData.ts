@@ -1,5 +1,5 @@
 export type TrackId = "dev" | "qa";
-export type SectionId = "home" | "projects" | "skills" | "experience" | "contact";
+export type SectionId = "home" | "projects" | "skills" | "experience" | "certifications" | "contact";
 
 export interface Project {
   name: string;
@@ -30,12 +30,51 @@ export const profileData = {
     location: "Surampalem, Andhra Pradesh",
     cgpa: "8.59/10",
     graduation: "2027",
+    period: "Sep 2023 – May 2027",
   },
   minors: ["AI-Native Development", "QA Automation"],
-  certification: {
-    name: "Oracle Cloud Infrastructure AI Foundations Associate",
-    earned: "October 2026",
-  },
+  experience: [
+    {
+      kind: "training",
+      organization: "Veeva System",
+      role: "Automation Testing Training (ICP)",
+      period: "ICP Track · Hands-on Training",
+      highlights: [
+        "Practiced Selenium WebDriver workflows covering browser navigation, form fields, dropdowns, alerts, frames, windows, and waits using XPath/CSS locators.",
+        "Structured reusable test exercises with TestNG annotations, assertions, groups, and parameters; organized test code using Maven and Page Object Model classes.",
+      ],
+      skills: ["Selenium WebDriver", "TestNG", "Maven", "POM", "XPath/CSS"],
+    },
+    {
+      kind: "internship",
+      organization: "Averixis Solutions Pvt. Ltd.",
+      role: "Java Developer Intern",
+      period: "Aug 2026 – Dec 2026",
+      highlights: [
+        "Applied Core Java concepts including OOP, exception handling, Collections Framework, and multithreading through practical coding and debugging exercises in IntelliJ IDEA.",
+        "Used Git and GitHub to track code changes and manage version-control workflows during Java development and debugging.",
+      ],
+      skills: ["Core Java", "OOP", "Collections", "Multithreading", "IntelliJ IDEA", "Git/GitHub"],
+    },
+    {
+      kind: "internship",
+      organization: "SkillDzire Technologies, Hyderabad",
+      role: "Web Development Intern",
+      period: "May 2025 – Jun 2025",
+      highlights: [
+        "Developed web application features using JavaScript and Node.js, integrating REST APIs with backend services and database workflows.",
+        "Debugged frontend/backend and input-validation issues; collaborated through Git-based workflows, code reviews, and Agile development practices.",
+      ],
+      skills: ["JavaScript", "Node.js", "REST APIs", "Agile", "Git/GitHub"],
+    },
+  ],
+  certifications: [
+    {
+      name: "Oracle Cloud Infrastructure AI Foundations Associate",
+      issuer: "Oracle",
+      earned: "October 2026",
+    },
+  ],
   links: {
     github: "https://github.com/ChandanLabs",
     leetcode: "https://leetcode.com/u/ChandanDebugs/",
@@ -191,5 +230,6 @@ export const sections: { id: SectionId; label: string }[] = [
   { id: "projects", label: "Projects" },
   { id: "skills", label: "Skills" },
   { id: "experience", label: "Experience" },
+  { id: "certifications", label: "Certifications" },
   { id: "contact", label: "Contact" },
 ];
