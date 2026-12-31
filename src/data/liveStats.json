@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-31T06:23:05.683Z",
+  "lastSynced": "2026-12-31T15:18:21.062Z",
   "syncSource": "GitHub Actions",
   "github": {
     "handle": "ChandanLabs",
@@ -7,15 +7,15 @@
     "publicRepos": 48,
     "followers": 68,
     "stars": 13,
-    "commitsLast30Days": 51,
+    "commitsLast30Days": 60,
     "pullRequestsLast30Days": 16,
     "recentActivity": [
       {
         "kind": "Push",
         "title": "1 commits pushed",
-        "repo": "submitready-aws",
-        "date": "2026-12-30T17:26:10Z",
-        "url": "https://github.com/ChandanLabs/submitready-aws/commits",
+        "repo": "Chandan-portfolio",
+        "date": "2026-12-30T18:11:57Z",
+        "url": "https://github.com/ChandanLabs/Chandan-portfolio/commits",
         "commitCount": 1,
         "pullRequestCount": 0
       },
@@ -23,7 +23,7 @@
         "kind": "Push",
         "title": "1 commits pushed",
         "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T17:11:02Z",
+        "date": "2026-12-30T18:44:57Z",
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
         "commitCount": 1,
         "pullRequestCount": 0
@@ -32,7 +32,7 @@
         "kind": "Push",
         "title": "1 commits pushed",
         "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T17:06:10Z",
+        "date": "2026-12-30T18:44:31Z",
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
         "commitCount": 1,
         "pullRequestCount": 0
@@ -41,7 +41,7 @@
         "kind": "Push",
         "title": "1 commits pushed",
         "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T17:05:07Z",
+        "date": "2026-12-30T17:16:29Z",
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
         "commitCount": 1,
         "pullRequestCount": 0
@@ -50,7 +50,7 @@
         "kind": "Push",
         "title": "1 commits pushed",
         "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T18:46:46Z",
+        "date": "2026-12-30T17:10:52Z",
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
         "commitCount": 1,
         "pullRequestCount": 0
@@ -59,7 +59,7 @@
         "kind": "Push",
         "title": "1 commits pushed",
         "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T17:15:32Z",
+        "date": "2026-12-30T17:10:30Z",
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
         "commitCount": 1,
         "pullRequestCount": 0
@@ -68,55 +68,55 @@
         "kind": "Push",
         "title": "1 commits pushed",
         "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T16:51:20Z",
+        "date": "2026-12-30T17:04:56Z",
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
         "commitCount": 1,
         "pullRequestCount": 0
       },
       {
-        "kind": "Pull request",
-        "title": "merged pull request #3",
+        "kind": "Push",
+        "title": "1 commits pushed",
         "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T18:49:28Z",
-        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/pull/3",
-        "commitCount": 0,
-        "pullRequestCount": 1
+        "date": "2026-12-30T16:52:53Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
       },
       {
-        "kind": "Pull request",
-        "title": "opened pull request #3",
+        "kind": "Push",
+        "title": "1 commits pushed",
         "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T18:45:06Z",
-        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/pull/3",
-        "commitCount": 0,
-        "pullRequestCount": 1
+        "date": "2026-12-30T16:49:11Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
       },
       {
-        "kind": "Pull request",
-        "title": "merged pull request #2",
-        "repo": "submitready-aws",
-        "date": "2026-12-30T18:44:53Z",
-        "url": "https://github.com/ChandanLabs/submitready-aws/pull/2",
-        "commitCount": 0,
-        "pullRequestCount": 1
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "sentinelai-security-platform",
+        "date": "2026-12-30T16:48:33Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
       },
       {
-        "kind": "Pull request",
-        "title": "opened pull request #2",
-        "repo": "submitready-aws",
-        "date": "2026-12-30T18:44:35Z",
-        "url": "https://github.com/ChandanLabs/submitready-aws/pull/2",
-        "commitCount": 0,
-        "pullRequestCount": 1
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "sentinelai-security-platform",
+        "date": "2026-12-30T16:47:46Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
       },
       {
-        "kind": "Pull request",
-        "title": "merged pull request #1",
-        "repo": "submitready-aws",
-        "date": "2026-12-30T18:43:54Z",
-        "url": "https://github.com/ChandanLabs/submitready-aws/pull/1",
-        "commitCount": 0,
-        "pullRequestCount": 1
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "veeva-practice-test-projects",
+        "date": "2026-12-30T18:20:32Z",
+        "url": "https://github.com/ChandanLabs/veeva-practice-test-projects/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
       }
     ],
     "topRepos": [
@@ -157,14 +157,14 @@
         "stars": 0,
         "url": "https://github.com/ChandanLabs/Chandan-portfolio",
         "description": "💻 \"Hi, I’m Chandan — a passionate Computer Science student and aspiring AI & Full Stack Developer. I love turning ideas into real-world applications, from Netflix and Spotify clones to my own portfolio site. Currently sharpening my skills in web development, AI, and DSA with Java — always eager to learn, build, and innovate!",
-        "pushedAt": "2026-12-31T05:58:40Z"
+        "pushedAt": "2026-12-31T14:35:39Z"
       },
       {
         "name": "ChandanLabs",
         "stars": 0,
         "url": "https://github.com/ChandanLabs/ChandanLabs",
         "description": "",
-        "pushedAt": "2026-12-31T05:01:52Z"
+        "pushedAt": "2026-12-31T06:25:46Z"
       },
       {
         "name": "sentinelai-security-platform",
@@ -196,7 +196,7 @@
     "easy": 95,
     "medium": 52,
     "hard": 4,
-    "ranking": 1210647,
+    "ranking": 1211200,
     "streak": 12
   }
 }
