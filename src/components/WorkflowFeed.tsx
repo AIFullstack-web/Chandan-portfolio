@@ -61,8 +61,22 @@ function relativeDate(value?: string) {
 }
 
 export function WorkflowFeed({ track }: { track: TrackId }) {
-  const activities = stats.github.recentActivity.slice(0, 5);
   const trackProjects = profileData.tracks[track].projects;
+  const trackRepositories = new Set(
+    trackProjects.flatMap((project) => {
+      const repository = project.url.match(/^https:\/\/github\.com\/[^/]+\/([^/?#]+)/i)?.[1];
+      return repository && repository.toLowerCase() !== "search" ? [repository.toLowerCase()] : [];
+    }),
+  );
+  const activities = stats.github.recentActivity
+    .filter((activity) => activity.repo && trackRepositories.has(activity.repo.toLowerCase()))
+    .slice(0, 5);
+  const updatedRepositories = (stats.github.updatedRepos || []).filter((repository) =>
+    trackRepositories.has(repository.name.toLowerCase()),
+  );
+  const topRepositories = stats.github.topRepos.filter((repository) =>
+    trackRepositories.has(repository.name.toLowerCase()),
+  );
   const synchedDate = stats.lastSynced
     ? new Intl.DateTimeFormat("en", { dateStyle: "medium", timeStyle: "short" }).format(new Date(stats.lastSynced))
     : "Waiting for the first scheduled sync";
@@ -74,10 +88,13 @@ export function WorkflowFeed({ track }: { track: TrackId }) {
           <span className="eyebrow">ENGINEERING SIGNAL · LIVE PIPELINE</span>
           <h2 id="feed-title">Work leaves a trail.</h2>
         </div>
-        <span className="sync-badge"><span className="sync-dot" /> Snapshot updated: {synchedDate} via {stats.syncSource}</span>
+        <div className="feed-meta">
+          <span className="sync-badge"><span className="sync-dot" /> Snapshot updated: {synchedDate} via {stats.syncSource}</span>
+          <span className="sync-badge"><span className={`track-signal-dot ${profileData.tracks[track].accent}`} /> {trackProjects.length} projects · {profileData.tracks[track].shortName}</span>
+        </div>
       </div>
 
-      <div className="signal-grid">
+      <div className={`signal-grid ${linkedinHighlights.length ? "with-linkedin" : ""}`}>
         <article className="signal-card github-signal">
           <div className="signal-card-heading">
             <span className="signal-icon"><Github size={18} /></span>
@@ -106,18 +123,18 @@ export function WorkflowFeed({ track }: { track: TrackId }) {
               <p className="feed-empty">Recent public activity appears here after the first scheduled sync.</p>
             )}
           </div>
-          {!!(stats.github.updatedRepos || []).length && (
+          {updatedRepositories.length > 0 && (
             <div className="repo-ribbon">
               <span className="micro-label">RECENTLY PUSHED REPOSITORIES</span>
-              {(stats.github.updatedRepos || []).slice(0, 3).map((repo) => (
+              {updatedRepositories.slice(0, 3).map((repo) => (
                 <a key={repo.name} href={repo.url} target="_blank" rel="noreferrer">{repo.name}<span> ★ {repo.stars}</span></a>
               ))}
             </div>
           )}
-          {!!stats.github.topRepos.length && (
+          {topRepositories.length > 0 && (
             <div className="repo-ribbon">
               <span className="micro-label">TOP REPOSITORIES BY STARS</span>
-              {stats.github.topRepos.slice(0, 3).map((repo) => (
+              {topRepositories.slice(0, 3).map((repo) => (
                 <a key={repo.name} href={repo.url} target="_blank" rel="noreferrer">{repo.name}<span> ★ {repo.stars}</span></a>
               ))}
             </div>
@@ -150,31 +167,22 @@ export function WorkflowFeed({ track }: { track: TrackId }) {
           <a className="signal-text-link" href={profileData.links.leetcode} target="_blank" rel="noreferrer">Open problem-solving profile <ArrowUpRight size={14} /></a>
         </article>
 
-        <article className="signal-card linkedin-signal">
-          <div className="signal-card-heading">
-            <span className="signal-icon linkedin-icon"><Linkedin size={18} /></span>
-            <span><b>LinkedIn highlights</b><small>Manually curated milestones</small></span>
-            {profileData.links.linkedin && <a href={profileData.links.linkedin} target="_blank" rel="noreferrer" aria-label="Open LinkedIn profile"><ArrowUpRight size={16} /></a>}
-          </div>
-          {linkedinHighlights.length ? linkedinHighlights.map((item) => (
+        {linkedinHighlights.length > 0 && (
+          <article className="signal-card linkedin-signal">
+            <div className="signal-card-heading">
+              <span className="signal-icon linkedin-icon"><Linkedin size={18} /></span>
+              <span><b>LinkedIn highlights</b><small>Manually curated milestones</small></span>
+              {profileData.links.linkedin && <a href={profileData.links.linkedin} target="_blank" rel="noreferrer" aria-label="Open LinkedIn profile"><ArrowUpRight size={16} /></a>}
+            </div>
+            {linkedinHighlights.map((item) => (
             <a className="linkedin-highlight" href={item.url} target="_blank" rel="noreferrer" key={item.url}>
               <small>{item.type || "HIGHLIGHT"} · {item.date || "Milestone"}</small>
               <b>{item.title}</b>
               <span>{item.description}</span>
             </a>
-          )) : (
-            <div className="linkedin-empty">
-              <span className="micro-label">MANUAL HIGHLIGHTS</span>
-              <p>LinkedIn blocks automated public-post syncing. Add a featured post or milestone in <code>src/data/linkedinHighlights.json</code> to publish it here.</p>
-              {profileData.links.linkedin && <a href={profileData.links.linkedin} target="_blank" rel="noreferrer">Visit LinkedIn <ArrowUpRight size={14} /></a>}
-            </div>
-          )}
-          <div className="track-signal">
-            <span className={`track-signal-dot ${profileData.tracks[track].accent}`} />
-            <span>Active lens</span><b>{profileData.tracks[track].shortName}</b>
-            <small>{trackProjects.length} curated projects</small>
-          </div>
-        </article>
+            ))}
+          </article>
+        )}
       </div>
     </section>
   );
