@@ -55,6 +55,32 @@ async function fetchJson(url, options = {}) {
   return response.json();
 }
 
+function groupActivity(activityItems) {
+  const grouped = [];
+  for (const activity of activityItems.map((item) => {
+    const parsedCount = Number.parseInt(item.title, 10);
+    const commitCount = item.kind === "Push"
+      ? Math.max(1, item.commitCount || (Number.isNaN(parsedCount) ? 1 : parsedCount))
+      : 0;
+    return {
+      ...item,
+      title: item.kind === "Push"
+        ? `${commitCount} ${commitCount === 1 ? "commit" : "commits"} pushed`
+        : item.title,
+      commitCount,
+    };
+  })) {
+    const previous = grouped.at(-1);
+    if (activity.kind === "Push" && previous?.kind === "Push" && previous.repo === activity.repo) {
+      previous.commitCount += activity.commitCount;
+      previous.title = `${previous.commitCount} ${previous.commitCount === 1 ? "commit" : "commits"} pushed`;
+    } else {
+      grouped.push({ ...activity });
+    }
+  }
+  return grouped;
+}
+
 async function syncGitHub(cached) {
   try {
     const [user, repos] = await Promise.all([
@@ -74,29 +100,31 @@ async function syncGitHub(cached) {
     }
 
     const cutoff = Date.now() - 30 * 24 * 60 * 60 * 1000;
-    const recentActivity = events
-      .filter((event) => ["PushEvent", "PullRequestEvent"].includes(event.type))
-      .slice(0, 12)
-      .map((event) => {
-        const repoName = event.repo?.name || "";
-        const [owner, name] = repoName.split("/");
-        const number = event.payload?.number;
-        const isPullRequest = event.type === "PullRequestEvent";
-        const activityTitle = isPullRequest
-          ? `${event.payload?.action || "Updated"} pull request #${number ?? ""}`.trim()
-          : `${Math.max(1, event.payload?.commits?.length || 1)} commit${event.payload?.commits?.length === 1 ? "" : "s"} pushed`;
-        return {
-          kind: isPullRequest ? "Pull request" : "Push",
-          title: activityTitle,
-          repo: name || repoName,
-          date: event.created_at,
-          url: isPullRequest && owner && name && number
-            ? `https://github.com/${owner}/${name}/pull/${number}`
-            : `https://github.com/${repoName}/commits`,
-          commitCount: isPullRequest ? 0 : Math.max(1, event.payload?.commits?.length || 1),
-          pullRequestCount: isPullRequest ? 1 : 0,
-        };
-      });
+    const activityEvents = eventsAvailable
+      ? events
+        .filter((event) => ["PushEvent", "PullRequestEvent"].includes(event.type))
+        .map((event) => {
+          const repoName = event.repo?.name || "";
+          const [owner, name] = repoName.split("/");
+          const number = event.payload?.number;
+          const isPullRequest = event.type === "PullRequestEvent";
+          const commitCount = isPullRequest ? 0 : Math.max(1, event.payload?.commits?.length || 1);
+          return {
+            kind: isPullRequest ? "Pull request" : "Push",
+            title: isPullRequest
+              ? `${event.payload?.action || "Updated"} pull request #${number ?? ""}`.trim()
+              : `${commitCount} ${commitCount === 1 ? "commit" : "commits"} pushed`,
+            repo: name || repoName,
+            date: event.created_at,
+            url: isPullRequest && owner && name && number
+              ? `https://github.com/${owner}/${name}/pull/${number}`
+              : `https://github.com/${repoName}/commits`,
+            commitCount,
+            pullRequestCount: isPullRequest ? 1 : 0,
+          };
+        })
+      : cached.github.recentActivity || [];
+    const recentActivity = groupActivity(activityEvents).slice(0, 12);
 
     const recentEvents = events.filter((event) => Date.parse(event.created_at) >= cutoff);
     const updatedRepos = repos
@@ -124,7 +152,7 @@ async function syncGitHub(cached) {
       pullRequestsLast30Days: eventsAvailable
         ? recentEvents.filter((event) => event.type === "PullRequestEvent").length
         : cached.github.pullRequestsLast30Days ?? null,
-      recentActivity: eventsAvailable ? recentActivity : cached.github.recentActivity || [],
+      recentActivity,
       topRepos: [...repos]
         .sort((a, b) => (b.stargazers_count || 0) - (a.stargazers_count || 0))
         .slice(0, 5)
@@ -138,7 +166,10 @@ async function syncGitHub(cached) {
     };
   } catch (error) {
     console.warn(`GitHub API unavailable; using cached GitHub snapshot: ${error.message}`);
-    return cached.github;
+    return {
+      ...cached.github,
+      recentActivity: groupActivity(cached.github.recentActivity || []).slice(0, 12),
+    };
   }
 }
 

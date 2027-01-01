@@ -65,6 +65,9 @@ async function runSync(scenario) {
         authorization: headers.Authorization || headers.authorization || null,
       });
       if (url === "https://api.github.com/users/ChandanLabs") {
+        if (process.env.MOCK_SCENARIO === "github-offline") {
+          return response({ message: "offline" }, 503);
+        }
         return response({ html_url: "https://github.com/ChandanLabs", public_repos: 2, followers: 4 });
       }
       if (url.startsWith("https://api.github.com/users/ChandanLabs/repos")) {
@@ -84,13 +87,31 @@ async function runSync(scenario) {
             type: "PushEvent",
             created_at: now,
             repo: { name: "ChandanLabs/fresh-repo" },
-            payload: { commits: [{}, {}] },
+            payload: { commits: [{}] },
+          },
+          {
+            type: "PushEvent",
+            created_at: now,
+            repo: { name: "ChandanLabs/fresh-repo" },
+            payload: { commits: [{}] },
+          },
+          {
+            type: "PushEvent",
+            created_at: now,
+            repo: { name: "ChandanLabs/fresh-repo" },
+            payload: { commits: [{}] },
           },
           {
             type: "PullRequestEvent",
             created_at: now,
             repo: { name: "ChandanLabs/fresh-repo" },
             payload: { action: "opened", number: 12 },
+          },
+          {
+            type: "PushEvent",
+            created_at: now,
+            repo: { name: "ChandanLabs/other-repo" },
+            payload: { commits: [{}] },
           },
         ]);
       }
@@ -141,9 +162,12 @@ test("refreshes changed GitHub and LeetCode data and scopes the token to GitHub"
 
   assert.equal(snapshot.github.publicRepos, 2);
   assert.equal(snapshot.github.stars, 7);
-  assert.equal(snapshot.github.commitsLast30Days, 2);
+  assert.equal(snapshot.github.commitsLast30Days, 4);
   assert.equal(snapshot.github.pullRequestsLast30Days, 1);
   assert.equal(snapshot.github.recentActivity[0].repo, "fresh-repo");
+  assert.equal(snapshot.github.recentActivity[0].title, "3 commits pushed");
+  assert.equal(snapshot.github.recentActivity[0].commitCount, 3);
+  assert.equal(snapshot.github.recentActivity[2].title, "1 commit pushed");
   assert.equal(snapshot.leetcode.totalSolved, 30);
   assert.equal(snapshot.leetcode.ranking, 42);
   assert.notEqual(snapshot.lastSynced, initialSnapshot.lastSynced);
@@ -162,6 +186,16 @@ test("keeps cached contribution counts when GitHub events are unavailable", asyn
   assert.equal(snapshot.github.publicRepos, 2);
   assert.equal(snapshot.github.commitsLast30Days, 40);
   assert.equal(snapshot.github.pullRequestsLast30Days, 7);
-  assert.deepEqual(snapshot.github.recentActivity, initialSnapshot.github.recentActivity);
+  assert.equal(snapshot.github.recentActivity[0].repo, initialSnapshot.github.recentActivity[0].repo);
+  assert.equal(snapshot.github.recentActivity[0].date, initialSnapshot.github.recentActivity[0].date);
+  assert.equal(snapshot.github.recentActivity[0].title, "1 commit pushed");
   assert.equal(snapshot.leetcode.totalSolved, 30);
+});
+
+test("normalizes cached GitHub activity if the profile API is unavailable", async () => {
+  const { snapshot } = await runSync("github-offline");
+
+  assert.equal(snapshot.github.publicRepos, initialSnapshot.github.publicRepos);
+  assert.equal(snapshot.github.commitsLast30Days, initialSnapshot.github.commitsLast30Days);
+  assert.equal(snapshot.github.recentActivity[0].title, "1 commit pushed");
 });

@@ -1,6 +1,6 @@
-import { ArrowUpRight, ChevronDown, Command, Moon, Sun, WandSparkles } from "lucide-react";
+import { ArrowUpRight, ChevronDown, Moon, Sun, WandSparkles } from "lucide-react";
 import { NavLink, Link } from "react-router-dom";
-import { profileData, sections, type TrackId } from "../data/profileData";
+import { profileData, trackSections, type TrackId } from "../data/profileData";
 import type { Theme } from "../hooks/useTheme";
 
 interface TopNavProps {
@@ -17,17 +17,17 @@ export function TopNav({ track, theme, onThemeChange }: TopNavProps) {
 
   return (
     <header className="topbar">
-      <Link to="/" className="topbar-brand" aria-label="Return to engineering gateway">
+      <Link to={`/${track}/home`} className="topbar-brand" aria-label={`Return to ${current.name} home`}>
         <span className={`brand-mark ${current.accent}`}>C<span>.</span></span>
         <span className="brand-meta">{profileData.name}<small>{current.name}</small></span>
       </Link>
 
       <nav className="section-nav" aria-label="Portfolio sections">
-        {sections.map((section) => (
+        {trackSections[track].map((section) => (
           <NavLink
             key={section.id}
-            to={section.id === "home" ? `/${track}` : `/${track}/${section.id}`}
-            end={section.id === "home"}
+            to={`/${track}/${section.id}`}
+            end
             className={({ isActive }) => isActive ? "section-link active" : "section-link"}
           >
             {section.label}
@@ -36,11 +36,6 @@ export function TopNav({ track, theme, onThemeChange }: TopNavProps) {
       </nav>
 
       <div className="topbar-controls">
-        <div className="track-pill" aria-label="Switch engineering track">
-          <Link to="/dev" className={track === "dev" ? "track-choice selected" : "track-choice"}>Dev & AI</Link>
-          <Link to="/qa" className={track === "qa" ? "track-choice selected" : "track-choice"}>QA & SDET</Link>
-          <Link to="/" className="gateway-button" aria-label="Return to gateway" title="Engineering gateway"><Command size={15} /></Link>
-        </div>
         <label className="theme-control">
           <ThemeIcon size={15} aria-hidden="true" />
           <select value={theme} onChange={(event) => onThemeChange(event.target.value as Theme)} aria-label="Color theme">

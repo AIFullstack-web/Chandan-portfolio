@@ -1,5 +1,5 @@
 export type TrackId = "dev" | "qa";
-export type SectionId = "home" | "projects" | "skills" | "experience" | "certifications" | "contact";
+export type SectionId = "home" | "about" | "projects" | "skills" | "experience" | "certifications" | "demo" | "contact";
 
 export interface Project {
   name: string;
@@ -14,12 +14,29 @@ export interface Track {
   id: TrackId;
   shortName: string;
   name: string;
-  gatewayTitle: string;
-  gatewayDescription: string;
   summary: string;
   accent: string;
   skills: string[];
   projects: Project[];
+}
+
+export interface ExperienceEntry {
+  kind: "training" | "internship";
+  organization: string;
+  role: string;
+  period: string;
+  highlights: string[];
+  skills: string[];
+  tracks: TrackId[];
+}
+
+export interface Certification {
+  name: string;
+  issuer: string;
+  type?: string;
+  status: string | null;
+  earned: string | null;
+  tracks: TrackId[];
 }
 
 export const profileData = {
@@ -39,6 +56,7 @@ export const profileData = {
       organization: "Veeva System",
       role: "Automation Testing Training (ICP)",
       period: "ICP Track · Hands-on Training",
+      tracks: ["qa"] as TrackId[],
       highlights: [
         "Practiced Selenium WebDriver workflows covering browser navigation, form fields, dropdowns, alerts, frames, windows, and waits using XPath/CSS locators.",
         "Structured reusable test exercises with TestNG annotations, assertions, groups, and parameters; organized test code using Maven and Page Object Model classes.",
@@ -50,6 +68,7 @@ export const profileData = {
       organization: "Averixis Solutions Pvt. Ltd.",
       role: "Java Developer Intern",
       period: "Aug 2026 – Dec 2026",
+      tracks: ["dev", "qa"] as TrackId[],
       highlights: [
         "Applied Core Java concepts including OOP, exception handling, Collections Framework, and multithreading through practical coding and debugging exercises in IntelliJ IDEA.",
         "Used Git and GitHub to track code changes and manage version-control workflows during Java development and debugging.",
@@ -61,13 +80,14 @@ export const profileData = {
       organization: "SkillDzire Technologies, Hyderabad",
       role: "Web Development Intern",
       period: "May 2025 – Jun 2025",
+      tracks: ["dev"] as TrackId[],
       highlights: [
         "Developed web application features using JavaScript and Node.js, integrating REST APIs with backend services and database workflows.",
         "Debugged frontend/backend and input-validation issues; collaborated through Git-based workflows, code reviews, and Agile development practices.",
       ],
       skills: ["JavaScript", "Node.js", "REST APIs", "Agile", "Git/GitHub"],
     },
-  ],
+  ] satisfies ExperienceEntry[],
   certifications: [
     {
       name: "AWS Academy Cloud Foundations",
@@ -75,6 +95,7 @@ export const profileData = {
       type: "Certification",
       status: "Certified",
       earned: null,
+      tracks: ["dev", "qa"] as TrackId[],
     },
     {
       name: "Oracle Cloud Infrastructure AI Foundations Associate",
@@ -82,6 +103,7 @@ export const profileData = {
       type: "Certification",
       status: "Certified",
       earned: "October 2026",
+      tracks: ["dev"] as TrackId[],
     },
     {
       name: "Oracle Java Foundations",
@@ -89,6 +111,7 @@ export const profileData = {
       type: "Certification",
       status: "Certified",
       earned: null,
+      tracks: ["dev", "qa"] as TrackId[],
     },
     {
       name: "Data Structures & Algorithms using Java",
@@ -96,6 +119,7 @@ export const profileData = {
       type: "Certification",
       status: "Elite (68%)",
       earned: null,
+      tracks: ["dev", "qa"] as TrackId[],
     },
     {
       name: "Data Science for Engineers",
@@ -103,8 +127,9 @@ export const profileData = {
       status: null,
       type: "Course",
       earned: null,
+      tracks: ["dev"] as TrackId[],
     },
-  ],
+  ] satisfies Certification[],
   links: {
     github: "https://github.com/ChandanLabs",
     leetcode: "https://leetcode.com/u/ChandanDebugs/",
@@ -120,8 +145,6 @@ export const profileData = {
       id: "dev",
       shortName: "Dev & AI",
       name: "AI-Native Software Development",
-      gatewayTitle: "AI-native software development",
-      gatewayDescription: "Full-Stack Java, Spring Boot, FastAPI & AI Systems",
       summary:
         "I design and build useful software by connecting robust application architecture, data, and applied AI.",
       accent: "violet",
@@ -194,9 +217,6 @@ export const profileData = {
       id: "qa",
       shortName: "QA & SDET",
       name: "Java QA Automation & SDET",
-      gatewayTitle: "Java QA automation & SDET",
-      gatewayDescription:
-        "Selenium, TestNG, BDD/Cucumber, REST Assured & CI/CD",
       summary:
         "I approach quality as an engineering system: repeatable checks, parallel-safe automation, API confidence, and actionable feedback.",
       accent: "lime",
@@ -255,11 +275,21 @@ export const profileData = {
   } satisfies Record<TrackId, Track>,
 } as const;
 
-export const sections: { id: SectionId; label: string }[] = [
-  { id: "home", label: "Home / About" },
-  { id: "projects", label: "Projects" },
-  { id: "skills", label: "Skills" },
-  { id: "experience", label: "Experience" },
-  { id: "certifications", label: "Certifications" },
-  { id: "contact", label: "Contact" },
-];
+export const trackSections: Record<TrackId, { id: SectionId; label: string }[]> = {
+  dev: [
+    { id: "home", label: "Home" },
+    { id: "about", label: "About" },
+    { id: "projects", label: "Projects" },
+    { id: "certifications", label: "Certificates" },
+    { id: "demo", label: "Demo" },
+    { id: "contact", label: "Contact" },
+  ],
+  qa: [
+    { id: "home", label: "Home / About" },
+    { id: "projects", label: "Projects" },
+    { id: "skills", label: "Skills" },
+    { id: "experience", label: "Experience" },
+    { id: "certifications", label: "Certifications" },
+    { id: "contact", label: "Contact" },
+  ],
+};
