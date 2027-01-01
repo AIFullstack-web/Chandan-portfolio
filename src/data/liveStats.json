@@ -1,22 +1,40 @@
 {
-  "lastSynced": "2027-01-01T11:05:32.901Z",
+  "lastSynced": "2027-01-01T18:52:52.250Z",
   "syncSource": "GitHub Actions",
   "github": {
     "handle": "ChandanLabs",
     "profileUrl": "https://github.com/ChandanLabs",
-    "publicRepos": 48,
-    "followers": 68,
-    "stars": 13,
-    "commitsLast30Days": 58,
-    "pullRequestsLast30Days": 33,
+    "publicRepos": 49,
+    "followers": 69,
+    "stars": 15,
+    "commitsLast30Days": 65,
+    "pullRequestsLast30Days": 30,
     "recentActivity": [
       {
+        "kind": "Pull request",
+        "title": "merged pull request #1",
+        "repo": "forge-compiler",
+        "date": "2027-01-01T18:45:11Z",
+        "url": "https://github.com/ChandanLabs/forge-compiler/pull/1",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "opened pull request #1",
+        "repo": "forge-compiler",
+        "date": "2027-01-01T18:43:30Z",
+        "url": "https://github.com/ChandanLabs/forge-compiler/pull/1",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
         "kind": "Push",
-        "title": "3 commits pushed",
+        "title": "24 commits pushed",
         "repo": "sentinelai-security-platform",
-        "date": "2026-12-31T16:03:19Z",
+        "date": "2026-12-31T16:21:59Z",
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
-        "commitCount": 3,
+        "commitCount": 24,
         "pullRequestCount": 0
       },
       {
@@ -99,27 +117,15 @@
         "url": "https://github.com/ChandanLabs/Chandan-portfolio/commits",
         "commitCount": 1,
         "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "3 commits pushed",
-        "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T17:12:06Z",
-        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
-        "commitCount": 3,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commit pushed",
-        "repo": "Chandan-portfolio",
-        "date": "2026-12-31T05:58:41Z",
-        "url": "https://github.com/ChandanLabs/Chandan-portfolio/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
       }
     ],
     "topRepos": [
+      {
+        "name": "forge-compiler",
+        "stars": 2,
+        "url": "https://github.com/ChandanLabs/forge-compiler",
+        "description": "Open-source deterministic software factory: compile business logic into secure, 60 FPS full-stack applications."
+      },
       {
         "name": "OmniSync",
         "stars": 2,
@@ -143,15 +149,23 @@
         "stars": 1,
         "url": "https://github.com/ChandanLabs/Chandanportfolio",
         "description": ""
-      },
-      {
-        "name": "Building-AI-agents",
-        "stars": 1,
-        "url": "https://github.com/ChandanLabs/Building-AI-agents",
-        "description": "A hands-on AI Agent Engineering Lab building intelligent systems from LLM fundamentals to tool use, memory, RAG, planning, multi-agent orchestration, evaluation, safety, and production-ready workflows."
       }
     ],
     "updatedRepos": [
+      {
+        "name": "forge-compiler",
+        "stars": 2,
+        "url": "https://github.com/ChandanLabs/forge-compiler",
+        "description": "Open-source deterministic software factory: compile business logic into secure, 60 FPS full-stack applications.",
+        "pushedAt": "2027-01-01T18:45:12Z"
+      },
+      {
+        "name": "Chandan-portfolio",
+        "stars": 0,
+        "url": "https://github.com/ChandanLabs/Chandan-portfolio",
+        "description": "💻 \"Hi, I’m Chandan — a passionate Computer Science student and aspiring AI & Full Stack Developer. I love turning ideas into real-world applications, from Netflix and Spotify clones to my own portfolio site. Currently sharpening my skills in web development, AI, and DSA with Java — always eager to learn, build, and innovate!",
+        "pushedAt": "2027-01-01T11:09:31Z"
+      },
       {
         "name": "submitready-aws",
         "stars": 0,
@@ -167,25 +181,11 @@
         "pushedAt": "2027-01-01T09:52:24Z"
       },
       {
-        "name": "Chandan-portfolio",
-        "stars": 0,
-        "url": "https://github.com/ChandanLabs/Chandan-portfolio",
-        "description": "💻 \"Hi, I’m Chandan — a passionate Computer Science student and aspiring AI & Full Stack Developer. I love turning ideas into real-world applications, from Netflix and Spotify clones to my own portfolio site. Currently sharpening my skills in web development, AI, and DSA with Java — always eager to learn, build, and innovate!",
-        "pushedAt": "2027-01-01T09:27:34Z"
-      },
-      {
         "name": "ChandanLabs",
         "stars": 0,
         "url": "https://github.com/ChandanLabs/ChandanLabs",
         "description": "",
         "pushedAt": "2027-01-01T05:25:15Z"
-      },
-      {
-        "name": "veeva-practice-test-projects",
-        "stars": 0,
-        "url": "https://github.com/ChandanLabs/veeva-practice-test-projects",
-        "description": "Multi-module Java Test Automation Framework (Selenium 4, TestNG, Maven, Page Object Model & REST API) built to industry SDET standards.",
-        "pushedAt": "2026-12-30T18:20:31Z"
       }
     ]
   },
