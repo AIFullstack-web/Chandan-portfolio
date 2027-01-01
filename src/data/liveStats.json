@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2026-12-31T21:52:28.686Z",
+  "lastSynced": "2027-01-01T02:44:26.185Z",
   "syncSource": "GitHub Actions",
   "github": {
     "handle": "ChandanLabs",
@@ -10,6 +10,33 @@
     "commitsLast30Days": 66,
     "pullRequestsLast30Days": 27,
     "recentActivity": [
+      {
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "Chandan-portfolio",
+        "date": "2026-12-31T05:58:41Z",
+        "url": "https://github.com/ChandanLabs/Chandan-portfolio/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "sentinelai-security-platform",
+        "date": "2026-12-30T18:44:05Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Push",
+        "title": "1 commits pushed",
+        "repo": "sentinelai-security-platform",
+        "date": "2026-12-30T18:43:58Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      },
       {
         "kind": "Push",
         "title": "1 commits pushed",
@@ -87,33 +114,6 @@
         "title": "merged pull request #8",
         "repo": "sentinelai-security-platform",
         "date": "2026-12-31T16:36:52Z",
-        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/pull/8",
-        "commitCount": 0,
-        "pullRequestCount": 1
-      },
-      {
-        "kind": "Pull request",
-        "title": "closed pull request #4",
-        "repo": "Chandan-portfolio",
-        "date": "2026-12-31T16:35:35Z",
-        "url": "https://github.com/AIFullstack-web/Chandan-portfolio/pull/4",
-        "commitCount": 0,
-        "pullRequestCount": 1
-      },
-      {
-        "kind": "Pull request",
-        "title": "opened pull request #4",
-        "repo": "Chandan-portfolio",
-        "date": "2026-12-31T16:34:24Z",
-        "url": "https://github.com/AIFullstack-web/Chandan-portfolio/pull/4",
-        "commitCount": 0,
-        "pullRequestCount": 1
-      },
-      {
-        "kind": "Pull request",
-        "title": "opened pull request #8",
-        "repo": "sentinelai-security-platform",
-        "date": "2026-12-31T16:30:32Z",
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform/pull/8",
         "commitCount": 0,
         "pullRequestCount": 1
