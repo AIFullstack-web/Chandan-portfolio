@@ -9,6 +9,7 @@ interface ActivityItem {
   repo?: string;
   date?: string;
   url?: string;
+  commitCount?: number;
 }
 
 interface StatsSnapshot {
@@ -60,6 +61,34 @@ function relativeDate(value?: string) {
   return new Intl.DateTimeFormat("en", { month: "short", day: "numeric" }).format(date);
 }
 
+function groupActivity(activityItems: ActivityItem[]) {
+  const grouped: ActivityItem[] = [];
+  for (const activity of activityItems) {
+    if (activity.kind !== "Push") {
+      grouped.push(activity);
+      continue;
+    }
+
+    const parsedCount = Number.parseInt(activity.title, 10);
+    const commitCount = Math.max(
+      1,
+      activity.commitCount || (Number.isNaN(parsedCount) ? 1 : parsedCount),
+    );
+    const previous = grouped[grouped.length - 1];
+    if (previous?.kind === "Push" && previous.repo === activity.repo) {
+      previous.commitCount = (previous.commitCount || 1) + commitCount;
+      previous.title = `${previous.commitCount} ${previous.commitCount === 1 ? "commit" : "commits"} pushed`;
+    } else {
+      grouped.push({
+        ...activity,
+        title: `${commitCount} ${commitCount === 1 ? "commit" : "commits"} pushed`,
+        commitCount,
+      });
+    }
+  }
+  return grouped;
+}
+
 export function WorkflowFeed({ track }: { track: TrackId }) {
   const trackProjects = profileData.tracks[track].projects;
   const trackRepositories = new Set(
@@ -68,7 +97,7 @@ export function WorkflowFeed({ track }: { track: TrackId }) {
       return repository && repository.toLowerCase() !== "search" ? [repository.toLowerCase()] : [];
     }),
   );
-  const activities = stats.github.recentActivity
+  const activities = groupActivity(stats.github.recentActivity)
     .filter((activity) => activity.repo && trackRepositories.has(activity.repo.toLowerCase()))
     .slice(0, 5);
   const updatedRepositories = (stats.github.updatedRepos || []).filter((repository) =>
