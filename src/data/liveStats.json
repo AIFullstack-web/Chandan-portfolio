@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2027-01-01T02:44:26.185Z",
+  "lastSynced": "2027-01-01T11:05:32.901Z",
   "syncSource": "GitHub Actions",
   "github": {
     "handle": "ChandanLabs",
@@ -7,116 +7,116 @@
     "publicRepos": 48,
     "followers": 68,
     "stars": 13,
-    "commitsLast30Days": 66,
-    "pullRequestsLast30Days": 27,
+    "commitsLast30Days": 58,
+    "pullRequestsLast30Days": 33,
     "recentActivity": [
       {
         "kind": "Push",
-        "title": "1 commits pushed",
+        "title": "3 commits pushed",
+        "repo": "sentinelai-security-platform",
+        "date": "2026-12-31T16:03:19Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
+        "commitCount": 3,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Pull request",
+        "title": "merged pull request #7",
         "repo": "Chandan-portfolio",
-        "date": "2026-12-31T05:58:41Z",
+        "date": "2027-01-01T09:16:13Z",
+        "url": "https://github.com/AIFullstack-web/Chandan-portfolio/pull/7",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "opened pull request #7",
+        "repo": "Chandan-portfolio",
+        "date": "2027-01-01T09:15:31Z",
+        "url": "https://github.com/AIFullstack-web/Chandan-portfolio/pull/7",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "closed pull request #6",
+        "repo": "Chandan-portfolio",
+        "date": "2027-01-01T09:09:24Z",
+        "url": "https://github.com/AIFullstack-web/Chandan-portfolio/pull/6",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Pull request",
+        "title": "opened pull request #6",
+        "repo": "Chandan-portfolio",
+        "date": "2027-01-01T09:09:16Z",
+        "url": "https://github.com/AIFullstack-web/Chandan-portfolio/pull/6",
+        "commitCount": 0,
+        "pullRequestCount": 1
+      },
+      {
+        "kind": "Push",
+        "title": "1 commit pushed",
+        "repo": "Chandan-portfolio",
+        "date": "2027-01-01T08:06:16Z",
         "url": "https://github.com/ChandanLabs/Chandan-portfolio/commits",
         "commitCount": 1,
         "pullRequestCount": 0
       },
       {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T18:44:05Z",
-        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T18:43:58Z",
-        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "submitready-aws",
-        "date": "2026-12-30T18:42:30Z",
-        "url": "https://github.com/ChandanLabs/submitready-aws/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
+        "kind": "Pull request",
+        "title": "merged pull request #5",
         "repo": "Chandan-portfolio",
-        "date": "2026-12-30T17:52:04Z",
-        "url": "https://github.com/ChandanLabs/Chandan-portfolio/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
+        "date": "2027-01-01T08:06:52Z",
+        "url": "https://github.com/AIFullstack-web/Chandan-portfolio/pull/5",
+        "commitCount": 0,
+        "pullRequestCount": 1
       },
       {
         "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "submitready-aws",
-        "date": "2026-12-30T17:26:36Z",
-        "url": "https://github.com/ChandanLabs/submitready-aws/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
+        "title": "1 commit pushed",
         "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T17:07:29Z",
-        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T17:15:43Z",
-        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T17:08:27Z",
-        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T17:07:58Z",
-        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
-      },
-      {
-        "kind": "Push",
-        "title": "1 commits pushed",
-        "repo": "sentinelai-security-platform",
-        "date": "2026-12-30T16:48:36Z",
+        "date": "2026-12-30T18:44:07Z",
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
         "commitCount": 1,
         "pullRequestCount": 0
       },
       {
         "kind": "Pull request",
-        "title": "merged pull request #8",
-        "repo": "sentinelai-security-platform",
-        "date": "2026-12-31T16:36:52Z",
-        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/pull/8",
+        "title": "opened pull request #5",
+        "repo": "Chandan-portfolio",
+        "date": "2027-01-01T06:40:31Z",
+        "url": "https://github.com/AIFullstack-web/Chandan-portfolio/pull/5",
         "commitCount": 0,
         "pullRequestCount": 1
+      },
+      {
+        "kind": "Push",
+        "title": "1 commit pushed",
+        "repo": "Chandan-portfolio",
+        "date": "2026-12-30T18:00:23Z",
+        "url": "https://github.com/ChandanLabs/Chandan-portfolio/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Push",
+        "title": "3 commits pushed",
+        "repo": "sentinelai-security-platform",
+        "date": "2026-12-30T17:12:06Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
+        "commitCount": 3,
+        "pullRequestCount": 0
+      },
+      {
+        "kind": "Push",
+        "title": "1 commit pushed",
+        "repo": "Chandan-portfolio",
+        "date": "2026-12-31T05:58:41Z",
+        "url": "https://github.com/ChandanLabs/Chandan-portfolio/commits",
+        "commitCount": 1,
+        "pullRequestCount": 0
       }
     ],
     "topRepos": [
@@ -153,32 +153,32 @@
     ],
     "updatedRepos": [
       {
-        "name": "Chandan-portfolio",
+        "name": "submitready-aws",
         "stars": 0,
-        "url": "https://github.com/ChandanLabs/Chandan-portfolio",
-        "description": "💻 \"Hi, I’m Chandan — a passionate Computer Science student and aspiring AI & Full Stack Developer. I love turning ideas into real-world applications, from Netflix and Spotify clones to my own portfolio site. Currently sharpening my skills in web development, AI, and DSA with Java — always eager to learn, build, and innovate!",
-        "pushedAt": "2026-12-31T21:24:50Z"
-      },
-      {
-        "name": "ChandanLabs",
-        "stars": 0,
-        "url": "https://github.com/ChandanLabs/ChandanLabs",
-        "description": "",
-        "pushedAt": "2026-12-31T19:53:13Z"
+        "url": "https://github.com/ChandanLabs/submitready-aws",
+        "description": "AWS-powered pre-submission quality gate that detects missing, inconsistent, and invalid application documents before submission.",
+        "pushedAt": "2027-01-01T09:53:13Z"
       },
       {
         "name": "sentinelai-security-platform",
         "stars": 1,
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform",
         "description": "AI-powered intelligent security monitoring and anomaly detection platform for real-time event analysis, risk scoring, alerts, and incident investigation.",
-        "pushedAt": "2026-12-31T16:38:13Z"
+        "pushedAt": "2027-01-01T09:52:24Z"
       },
       {
-        "name": "submitready-aws",
+        "name": "Chandan-portfolio",
         "stars": 0,
-        "url": "https://github.com/ChandanLabs/submitready-aws",
-        "description": "AWS-powered pre-submission quality gate that detects missing, inconsistent, and invalid application documents before submission.",
-        "pushedAt": "2026-12-30T18:44:52Z"
+        "url": "https://github.com/ChandanLabs/Chandan-portfolio",
+        "description": "💻 \"Hi, I’m Chandan — a passionate Computer Science student and aspiring AI & Full Stack Developer. I love turning ideas into real-world applications, from Netflix and Spotify clones to my own portfolio site. Currently sharpening my skills in web development, AI, and DSA with Java — always eager to learn, build, and innovate!",
+        "pushedAt": "2027-01-01T09:27:34Z"
+      },
+      {
+        "name": "ChandanLabs",
+        "stars": 0,
+        "url": "https://github.com/ChandanLabs/ChandanLabs",
+        "description": "",
+        "pushedAt": "2027-01-01T05:25:15Z"
       },
       {
         "name": "veeva-practice-test-projects",
@@ -196,7 +196,7 @@
     "easy": 95,
     "medium": 53,
     "hard": 4,
-    "ranking": 1211200,
+    "ranking": 1202903,
     "streak": 12
   }
 }
