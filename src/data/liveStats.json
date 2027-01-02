@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2027-01-02T07:45:28.446Z",
+  "lastSynced": "2027-01-02T15:20:48.716Z",
   "syncSource": "GitHub Actions",
   "github": {
     "handle": "ChandanLabs",
@@ -153,18 +153,18 @@
     ],
     "updatedRepos": [
       {
+        "name": "Chandan-portfolio",
+        "stars": 0,
+        "url": "https://github.com/ChandanLabs/Chandan-portfolio",
+        "description": "💻 \"Hi, I’m Chandan — a passionate Computer Science student and aspiring AI & Full Stack Developer. I love turning ideas into real-world applications, from Netflix and Spotify clones to my own portfolio site. Currently sharpening my skills in web development, AI, and DSA with Java — always eager to learn, build, and innovate!",
+        "pushedAt": "2027-01-02T07:46:43Z"
+      },
+      {
         "name": "ChandanLabs",
         "stars": 0,
         "url": "https://github.com/ChandanLabs/ChandanLabs",
         "description": "",
         "pushedAt": "2027-01-02T04:53:20Z"
-      },
-      {
-        "name": "Chandan-portfolio",
-        "stars": 0,
-        "url": "https://github.com/ChandanLabs/Chandan-portfolio",
-        "description": "💻 \"Hi, I’m Chandan — a passionate Computer Science student and aspiring AI & Full Stack Developer. I love turning ideas into real-world applications, from Netflix and Spotify clones to my own portfolio site. Currently sharpening my skills in web development, AI, and DSA with Java — always eager to learn, build, and innovate!",
-        "pushedAt": "2027-01-02T00:44:59Z"
       },
       {
         "name": "forge-compiler",
@@ -196,7 +196,7 @@
     "easy": 95,
     "medium": 53,
     "hard": 4,
-    "ranking": 1202903,
+    "ranking": 1203441,
     "streak": 12
   }
 }
