@@ -1,22 +1,22 @@
 {
-  "lastSynced": "2027-01-02T00:43:52.362Z",
+  "lastSynced": "2027-01-02T07:45:28.446Z",
   "syncSource": "GitHub Actions",
   "github": {
     "handle": "ChandanLabs",
     "profileUrl": "https://github.com/ChandanLabs",
     "publicRepos": 49,
     "followers": 69,
-    "stars": 15,
-    "commitsLast30Days": 76,
-    "pullRequestsLast30Days": 20,
+    "stars": 18,
+    "commitsLast30Days": 85,
+    "pullRequestsLast30Days": 9,
     "recentActivity": [
       {
         "kind": "Push",
-        "title": "32 commits pushed",
+        "title": "44 commits pushed",
         "repo": "sentinelai-security-platform",
-        "date": "2026-12-31T16:38:14Z",
+        "date": "2026-12-31T16:22:01Z",
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
-        "commitCount": 32,
+        "commitCount": 44,
         "pullRequestCount": 0
       },
       {
@@ -122,7 +122,7 @@
     "topRepos": [
       {
         "name": "forge-compiler",
-        "stars": 2,
+        "stars": 5,
         "url": "https://github.com/ChandanLabs/forge-compiler",
         "description": "Open-source deterministic software factory: compile business logic into secure, 60 FPS full-stack applications."
       },
@@ -153,15 +153,22 @@
     ],
     "updatedRepos": [
       {
+        "name": "ChandanLabs",
+        "stars": 0,
+        "url": "https://github.com/ChandanLabs/ChandanLabs",
+        "description": "",
+        "pushedAt": "2027-01-02T04:53:20Z"
+      },
+      {
         "name": "Chandan-portfolio",
         "stars": 0,
         "url": "https://github.com/ChandanLabs/Chandan-portfolio",
         "description": "💻 \"Hi, I’m Chandan — a passionate Computer Science student and aspiring AI & Full Stack Developer. I love turning ideas into real-world applications, from Netflix and Spotify clones to my own portfolio site. Currently sharpening my skills in web development, AI, and DSA with Java — always eager to learn, build, and innovate!",
-        "pushedAt": "2027-01-01T18:52:58Z"
+        "pushedAt": "2027-01-02T00:44:59Z"
       },
       {
         "name": "forge-compiler",
-        "stars": 2,
+        "stars": 5,
         "url": "https://github.com/ChandanLabs/forge-compiler",
         "description": "Open-source deterministic software factory: compile business logic into secure, 60 FPS full-stack applications.",
         "pushedAt": "2027-01-01T18:45:12Z"
@@ -179,13 +186,6 @@
         "url": "https://github.com/ChandanLabs/sentinelai-security-platform",
         "description": "AI-powered intelligent security monitoring and anomaly detection platform for real-time event analysis, risk scoring, alerts, and incident investigation.",
         "pushedAt": "2027-01-01T09:52:24Z"
-      },
-      {
-        "name": "ChandanLabs",
-        "stars": 0,
-        "url": "https://github.com/ChandanLabs/ChandanLabs",
-        "description": "",
-        "pushedAt": "2027-01-01T05:25:15Z"
       }
     ]
   },
