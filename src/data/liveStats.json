@@ -1,5 +1,5 @@
 {
-  "lastSynced": "2027-01-01T18:52:52.250Z",
+  "lastSynced": "2027-01-02T00:43:52.362Z",
   "syncSource": "GitHub Actions",
   "github": {
     "handle": "ChandanLabs",
@@ -7,9 +7,18 @@
     "publicRepos": 49,
     "followers": 69,
     "stars": 15,
-    "commitsLast30Days": 65,
-    "pullRequestsLast30Days": 30,
+    "commitsLast30Days": 76,
+    "pullRequestsLast30Days": 20,
     "recentActivity": [
+      {
+        "kind": "Push",
+        "title": "32 commits pushed",
+        "repo": "sentinelai-security-platform",
+        "date": "2026-12-31T16:38:14Z",
+        "url": "https://github.com/ChandanLabs/sentinelai-security-platform/commits",
+        "commitCount": 32,
+        "pullRequestCount": 0
+      },
       {
         "kind": "Pull request",
         "title": "merged pull request #1",
@@ -108,15 +117,6 @@
         "url": "https://github.com/AIFullstack-web/Chandan-portfolio/pull/5",
         "commitCount": 0,
         "pullRequestCount": 1
-      },
-      {
-        "kind": "Push",
-        "title": "1 commit pushed",
-        "repo": "Chandan-portfolio",
-        "date": "2026-12-30T18:00:23Z",
-        "url": "https://github.com/ChandanLabs/Chandan-portfolio/commits",
-        "commitCount": 1,
-        "pullRequestCount": 0
       }
     ],
     "topRepos": [
@@ -153,18 +153,18 @@
     ],
     "updatedRepos": [
       {
+        "name": "Chandan-portfolio",
+        "stars": 0,
+        "url": "https://github.com/ChandanLabs/Chandan-portfolio",
+        "description": "💻 \"Hi, I’m Chandan — a passionate Computer Science student and aspiring AI & Full Stack Developer. I love turning ideas into real-world applications, from Netflix and Spotify clones to my own portfolio site. Currently sharpening my skills in web development, AI, and DSA with Java — always eager to learn, build, and innovate!",
+        "pushedAt": "2027-01-01T18:52:58Z"
+      },
+      {
         "name": "forge-compiler",
         "stars": 2,
         "url": "https://github.com/ChandanLabs/forge-compiler",
         "description": "Open-source deterministic software factory: compile business logic into secure, 60 FPS full-stack applications.",
         "pushedAt": "2027-01-01T18:45:12Z"
-      },
-      {
-        "name": "Chandan-portfolio",
-        "stars": 0,
-        "url": "https://github.com/ChandanLabs/Chandan-portfolio",
-        "description": "💻 \"Hi, I’m Chandan — a passionate Computer Science student and aspiring AI & Full Stack Developer. I love turning ideas into real-world applications, from Netflix and Spotify clones to my own portfolio site. Currently sharpening my skills in web development, AI, and DSA with Java — always eager to learn, build, and innovate!",
-        "pushedAt": "2027-01-01T11:09:31Z"
       },
       {
         "name": "submitready-aws",
